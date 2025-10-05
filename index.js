@@ -10,7 +10,7 @@ const db = new pg.Client({
   user: "postgres",
   host: "localhost",
   database: "world",
-  password: "162998avAV!",
+  password: "123456",
   port: 5432,
 });
 
